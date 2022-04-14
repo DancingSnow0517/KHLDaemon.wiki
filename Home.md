@@ -1,1 +1,1 @@
-KHLDaemon
+# 欢迎来到 KHLDaemon wiki!
